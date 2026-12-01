@@ -54,6 +54,8 @@ main{
 .search{
     width: 40%;
     position: relative;
+    display: flex;
+    flex-direction: column;
 }
 
 .search img{
@@ -76,6 +78,35 @@ main{
     background: var(--fundo);
 
     outline: none;
+
+    color: var(--preto);
+}
+
+.resultados{
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--fundo);
+    border-radius: 8px;
+    overflow: hidden;
+
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    width: 100%;
+    z-index: 100;
+}
+
+.resultadosreceitas{
+    background-color: var(--fundo);
+    color:var(--preto) ;
+    text-decoration: none;
+    padding:5px 10px;
+
+}
+.resultadosreceitas:hover{
+    background-color: color-mix(in srgb, var(--fundo) 80%, var(--preto)20%);
 }
 
 nav{
