@@ -1,4 +1,4 @@
-const pesquisa = document.getElementById("pesquisa");
+const pesquisa = document.querySelector("#pesquisa");
 const resultado = document.querySelector(".resultados");
 
 pesquisa.addEventListener("input", () => {
@@ -7,6 +7,7 @@ pesquisa.addEventListener("input", () => {
 
     if (termo === "") {
         resultado.innerHTML="";
+        pesquisa.classList.remove("pesquisando");
     } else {
         const encontrados = receitas.filter(receita => 
             receita.ingredientes.some( ingredientes =>
@@ -18,7 +19,9 @@ pesquisa.addEventListener("input", () => {
         resultado.innerHTML = "";
 
         encontrados.forEach(receitas => { 
-            resultado.innerHTML += `<a class="resultadosreceitas" href="${receitas.site}">${receitas.nome}</a>`;
+            resultado.innerHTML += `<a class="resultadosreceitas" href="${receitas.site}">${receitas.ingredientes}: ${receitas.nome}</a>`;
         });
+
+        pesquisa.classList.add("pesquisando")
     }
 });
