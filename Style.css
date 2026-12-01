@@ -31,25 +31,7 @@ main{
     background: var(--cor-principal);
 }
 
-.logo{
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
 
-.logo img{
-    width: 50px;
-}
-
-.logo h1{
-    font-family: 'Imperial Script', cursive;
-    font-size: 3rem;
-    color:var(--fundo);
-}
-
-.logo-link{
-    text-decoration: none;
-}
 
 .search{
     width: 40%;
@@ -237,6 +219,8 @@ nav img{
 }
 /*ICONES GRANDES*/
 .iconegrande{
+    width: 80px;
+    height: 70px;
 
 }
 /*ICONES MÉDIOS*/
@@ -272,4 +256,9 @@ nav img{
 #abrirpopup{
     mask-image: url(pictures/Vector.png);
     background-color: var(--cor-principal);
+}
+
+#logo{
+    mask-image: url(icons/TerraBiteLogo.png);
+    background-color: var(--fundo);
 }
