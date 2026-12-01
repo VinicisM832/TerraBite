@@ -14,6 +14,9 @@ const receitas = [
     nome:"Bolo de Talos Beterraba",
     descrição:"Bolo de chocolate úmido aproveitando talos de beterraba",
     ingredientes:["Talo de beterraba"],
+    dificuldade:"média",
+    avaliação: 4.7,
+    tipo:"sobremesa",
     tempo:60,
     nota:4.5},
 

@@ -4,6 +4,10 @@
     padding:20px;
 }
 
+h4,p,h2,li,h3{
+    color: var(--preto);
+}
+
 /* TOPO */
 
 .topo{
@@ -15,6 +19,7 @@
 }
 
 .foto-receita{
+    width: 100%;
     border-radius:12px;
     overflow:hidden;
     height:100%;
@@ -55,7 +60,6 @@
 
 .card-mini img{
     width:60px;
-    height:px;
     border-radius:50%;
     background:transparent;
     object-fit:contain;
