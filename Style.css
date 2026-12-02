@@ -54,13 +54,16 @@ main{
     padding: 12px 20px 12px 45px;
 
     border: none;
-    border-radius: 15px;
 
     background: var(--fundo);
 
     outline: none;
 
     color: var(--preto);
+}
+
+.sempesquisa{
+    border-radius: 15px;
 }
 
 .pesquisando{

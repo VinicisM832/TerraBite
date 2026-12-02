@@ -1,12 +1,16 @@
 const pesquisa = document.querySelector("#pesquisa");
 const resultado = document.querySelector(".resultados");
 
+pesquisa.classList.add("sempesquisa")
 pesquisa.addEventListener("input", () => {
 
     const termo = pesquisa.value.toLowerCase();
 
     if (termo === "") {
+
         resultado.innerHTML="";
+
+        pesquisa.classList.add("sempesquisa");
         pesquisa.classList.remove("pesquisando");
     } else {
         const encontrados = receitas.filter(receita => 
