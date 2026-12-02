@@ -1,28 +1,4 @@
-/* TÍTULO E VOLTAR */
-.titulo-receitas {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    margin-bottom: 30px;
-}
 
-.titulo-receitas h2 {
-    margin: 0;
-    color: var(--cor-principal);
-    font-size: 32px;
-}
-
-.titulo-receitas .btn-sair img {
-    width: 32px;
-    height: 32px;
-    object-fit: contain;
-    cursor: pointer;
-    transition: transform .2s;
-}
-
-.titulo-receitas .btn-sair img:hover {
-    transform: translateX(-3px);
-}
 
 /* RECEITAS E GRID */
 .receitas {
@@ -322,37 +298,3 @@
     }
 }
 
-.titulo-receitas {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    margin-bottom: 30px;
-}
-
-.btn-sair {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border: none;
-    outline: none;
-    box-shadow: none;
-    background: transparent;
-    padding: 0;
-    cursor: pointer;
-}
-
-.btn-sair img {
-    display: block;
-    width: 32px;
-    height: 32px;
-    object-fit: contain;
-    transition: transform 0.25s ease;
-}
-
-.btn-sair:hover img {
-    transform: translateX(-5px);
-}
-
-.btn-sair:active img {
-    transform: scale(0.9);
-}

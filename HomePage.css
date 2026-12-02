@@ -4,7 +4,8 @@
     max-width: 1200px;
 
     margin: auto;
-    padding: 80px 40px;
+    margin-top: 60px;
+    margin-bottom: 30px;
 
     display: flex;
     align-items: center;
@@ -76,7 +77,8 @@
 
 @media (max-width: 1024px){
     .hero{
-        padding: 60px 20px;
+        margin-top: 40px;
+        margin-bottom: 20px;
         gap: 30px;
     }
 
@@ -102,8 +104,6 @@
         max-width: 100%;
         flex-direction: column;
         text-align: center;
-
-        padding: 40px 20px;
     }
 
     .texto p{
@@ -132,10 +132,6 @@
 /* CELULARES PEQUENOS */
 
 @media (max-width: 480px){
-    main{
-        max-width: 95%;
-    }
-
     .texto h2{
         font-size: 2.2rem;
     }
@@ -154,163 +150,4 @@
     }
 }
 
-
-@import url('https://fonts.googleapis.com/css2?family=Imperial+Script&family=Poppins:wght@300;400;500;600;700&display=swap');
-
-/*header*/
-.navbar{
-    width: 100%;
-    height: 90px;
-
-    display: flex;
-    flex-wrap: nowrap;
-    align-items: center;
-    justify-content: space-between;
-
-    padding: 0 40px;
-
-    background: var(--cor-principal);
-}
-
-.logo{
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.logo img{
-    width: 50px;
-}
-
-.logo h1{
-    font-family: 'Imperial Script', cursive;
-    font-size: 3rem;
-    color:var(--fundo);
-}
-
-.logo-link{
-    text-decoration: none;
-}
-
-.search{
-    width: 40%;
-    position: relative;
-    
-}
-
-.search input{
-    width: 100%;
-
-    padding: 12px 20px 12px 45px;
-
-    border: none;
-    border-radius: 30px;
-
-    background: var(--fundo);
-
-    outline: none;
-}
-
-nav{
-    display: flex;
-    gap: 30px;
-}
-
-nav a{
-    display: flex;
-    align-items: center;
-    gap: 8px;
-
-    text-decoration: none;
-    color:var(--fundo);
-    font-weight: 500;
-}
-
-nav a:hover{
-    text-decoration: underline;
-    
-}
-
-/* ACESSIBILIDADE */
-
-.acessibilidade{
-    position: fixed;
-
-    right: 30px;
-    bottom: 30px;
-
-    width: 65px;
-    height: 65px;
-
-    cursor: pointer;
-}
-
-.acessibilidade img{
-    width: 100%;
-    height: 100%;
-
-    display: block;
-}
-
-/* TABLETS */
-
-@media (max-width: 1024px){
-
-    .navbar{
-        padding: 0 20px;
-    }
-
-    .logo h1{
-        font-size: 2.5rem;
-    }
-
-    .search{
-        width: 35%;
-    }
-}
-
-/* CELULARES */
-
-@media (max-width: 768px){
-
-    .navbar{
-        height: auto;
-
-        flex-direction: column;
-        gap: 15px;
-
-        padding: 20px;
-    }
-
-    .search{
-        width: 100%;
-    }
-
-    nav{
-        gap: 20px;
-    }
-
-    .acessibilidade{
-        width: 60px;
-        height: 60px;
-
-        right: 15px;
-        bottom: 15px;
-    }
-}
-
-/* CELULARES PEQUENOS */
-
-@media (max-width: 480px){
-
-    .logo h1{
-        font-size: 2rem;
-    }
-
-    nav{
-        flex-direction: row;
-        align-items: center;
-        gap: 10px;
-    }
-}
 

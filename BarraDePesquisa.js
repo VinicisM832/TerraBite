@@ -12,7 +12,8 @@ pesquisa.addEventListener("input", () => {
         const encontrados = receitas.filter(receita => 
             receita.ingredientes.some( ingredientes =>
                 ingredientes.toLowerCase().includes(termo)
-            )
+            ) || 
+            receita.nome.toLowerCase().includes(termo)
         );
         console.log(encontrados);
 
