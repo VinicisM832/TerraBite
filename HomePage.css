@@ -18,6 +18,13 @@
     flex: 1;
 }
 
+.texto .boas-vindas {
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--cor-principal);
+}
+
 .texto h3{
     font-size: 3rem;
     color: var(--cor-principal);

@@ -142,6 +142,10 @@ if (formulario) {
     // ---------------------------------------------------
 
     function exibirSucessoERedirecionar() {
+        // Guarda o nome para a Home mostrar "Bem-Vindo(a) Nome!"
+        // (só o nome — nunca salve a senha no navegador)
+        localStorage.setItem("terrabite_nome", campos.nome.value.trim());
+
         // Esconde a tela de cadastro
         document.querySelector(".container").style.display = "none";
 
