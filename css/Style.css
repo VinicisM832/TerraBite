@@ -251,7 +251,7 @@ nav img{
 
 /*icones*/ 
 #lupa{
-    mask-image: url("icons/Vector.png");
+    mask-image: url("../icons/Vector.png");
     width: 20px;
     position: absolute;
     left: 15px;
@@ -260,20 +260,20 @@ nav img{
     transform: translateY(-50%);
 }
 #educaçao{
-    mask-image: url("icons/icone\ educaçao.png");   
+    mask-image: url("../icons/icone\ educaçao.png");   
     background-color: var(--fundo);
 }
 #perfil{
-    mask-image: url("icons/icone\ perfil.png");
+    mask-image: url("../icons/icone\ perfil.png");
     background-color: var(--fundo);
 }
 
 #abrirpopup{
-    mask-image: url(pictures/Vector.png);
+    mask-image: url("../pictures/Vector.png");
     background-color: var(--cor-principal);
 }
 
 #logo{
-    mask-image: url(icons/TerraBiteLogo.png);
+    mask-image: url("../icons/TerraBiteLogo.png");
     background-color: var(--fundo);
 }

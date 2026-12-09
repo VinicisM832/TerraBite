@@ -23,8 +23,9 @@ pesquisa.addEventListener("input", () => {
 
         resultado.innerHTML = "";
 
-        encontrados.forEach(receitas => { 
-            resultado.innerHTML += `<a class="resultadosreceitas" href="${receitas.site}">${receitas.ingredientes}: ${receitas.nome}</a>`;
+        encontrados.forEach(receitas => {
+            const receiptPrefix = document.baseURI.includes("/html/") ? "" : "html/";
+            resultado.innerHTML += `<a class="resultadosreceitas" href="${receitas.site ? receiptPrefix + 'receita.html' : '#'}">${receitas.ingredientes}: ${receitas.nome}</a>`;
         });
 
         pesquisa.classList.add("pesquisando")

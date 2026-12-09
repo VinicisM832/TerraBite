@@ -155,21 +155,21 @@ button.caixa.ativo {
 /*ICONES*/
 
 #escuro{
-    mask-image: url("icons/lua.png") ;
+    mask-image: url("../icons/lua.png") ;
 }
 
 #claro{
-    mask-image: url("icons/sol.png");
+    mask-image: url("../icons/sol.png");
 }
 
 #voltar{
-    mask-image: url("icons/voltar.png");
+    mask-image: url("../icons/voltar.png");
 }
 
 #fechar{
-    mask-image: url("icons/fechar.png");
+    mask-image: url("../icons/fechar.png");
 }
 
 #daltonico{
-    mask-image: url("icons/olho.png");
+    mask-image: url("../icons/olho.png");
 }

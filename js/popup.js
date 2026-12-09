@@ -7,7 +7,9 @@ if (!areapopup || !abrir) {
 } else {
 
     // Carregar o HTML externo
-    fetch("popup.html")
+    const popupUrl = "popup.html";
+
+    fetch(popupUrl)
         .then(resposta => {
             if (!resposta.ok) {
                 throw new Error(

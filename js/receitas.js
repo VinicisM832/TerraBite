@@ -1,5 +1,7 @@
+const assetPrefix = document.baseURI.includes("/html/") ? "../" : "";
+
 const receitas = [
-    {imagem:"pictures/sucoverde.png",
+    {imagem:`${assetPrefix}pictures/sucoverde.png`,
     alt:"Suco Verde",
     site:"",
     nome:"Suco Verde com Folhas de Cenoura",
@@ -8,7 +10,7 @@ const receitas = [
     tempo:20,
     nota:3.0},
 
-    {imagem:"pictures/bolobeterraba.png",
+    {imagem:`${assetPrefix}pictures/bolobeterraba.png`,
     alt:"Bolo de Talos Beterraba",
     site:"receita.html",
     nome:"Bolo de Talos Beterraba",
@@ -20,7 +22,7 @@ const receitas = [
     tempo:60,
     nota:4.5},
 
-    {imagem:"pictures/Geleia.png",
+    {imagem:`${assetPrefix}pictures/Geleia.png`,
     alt:"Receita",
     site:"",
     nome:"Geleias de Casca de Frutas",
@@ -29,7 +31,7 @@ const receitas = [
     tempo:90,
     nota:5.0},
 
-    {imagem:"pictures/farofa.png",
+    {imagem:`${assetPrefix}pictures/farofa.png`,
     alt:"Receita",
     site:"",
     nome:"Farofa Nutritiva de Talos",
@@ -38,7 +40,7 @@ const receitas = [
     tempo:30,
     nota:4.0},
 
-    {imagem:"pictures/risoto.png",
+    {imagem:`${assetPrefix}pictures/risoto.png`,
     alt:"Receita",
     site:"",
     nome:"Risoto de Talos de Espinafre",
@@ -47,7 +49,7 @@ const receitas = [
     tempo:30,
     nota:4.5},
 
-    {imagem:"pictures/salada2.png",
+    {imagem:`${assetPrefix}pictures/salada2.png`,
     alt:"Receita",
     site:"",
     nome:"Bowl de Frango com Legumes e Grãos",

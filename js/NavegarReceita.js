@@ -21,12 +21,12 @@ else {
 
             <div class="info">
                 <div>
-                    <img src="icons/relógio.png" alt="Tempo">
+                    <img src="../icons/relógio.png" alt="Tempo">
                     <span>${receitas.tempo} min</span>
                 </div>
 
                 <div>
-                    <img src="pictures/estrela.png" alt="Estrela">
+                    <img src="../pictures/estrela.png" alt="Estrela">
                     <span>${receitas.nota.toFixed(1)}</span>
                 </div>
             </div>
